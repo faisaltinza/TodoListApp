@@ -32,7 +32,7 @@ function handleSignout() {
 
   return (
     <nav className="bg-gray-800 p-4 text-white shadow-md flex justify-between items-center">
-      <div className="text-xl font-bold italic">📋 Todo List App</div>
+      <div className="text-xl font-bold italic">📋 Omars Todo app</div>
       <ul>
       
       {pathname === '/login' && (
